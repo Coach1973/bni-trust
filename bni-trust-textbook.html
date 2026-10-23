@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BNI 系統實戰與心態修練教材｜信任資產活教材</title>
+<meta name="description" content="從商業本質、情緒智慧到 76 國世界級規則：打造不可摧毀的信任資產與事業槓桿。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#CF2031; --navy:#1E293B; --navy-2:#0F172A;
+  --gold:#D4AF37; --gold-soft:#F3E7BE; --bg:#F8FAFC; --paper:#FFFFFF;
+  --ink:#1E293B; --ink-2:#475569; --line:#E2E8F0;
+  --serif:"Noto Serif TC","Songti TC",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --measure:40em;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:21px;line-height:1.85;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.3;margin:0}
+p{margin:0 0 1em}
+strong{color:var(--red);font-weight:700}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+
+/* ---------- top bar ---------- */
+.bar{position:sticky;top:0;z-index:20;background:rgba(15,23,42,.94);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(212,175,55,.35)}
+.bar .wrap{display:flex;align-items:center;gap:24px;height:72px}
+.bar .brand{font-family:var(--serif);font-weight:700;font-size:20px;color:var(--gold);white-space:nowrap;text-decoration:none}
+.bar nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{font-size:20px;text-decoration:none;padding:8px 14px;border-radius:999px;white-space:nowrap;color:#CBD5E1;transition:background .15s,color .15s}
+.bar nav a:hover,.bar nav a.on{background:rgba(212,175,55,.16);color:var(--gold)}
+.progress{position:absolute;left:0;bottom:-1px;height:3px;background:var(--red);width:0}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:#FFF8E7;color:var(--navy);overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,252,243,.97) 0%,rgba(255,250,238,.92) 44%,rgba(255,248,231,.35) 62%,rgba(255,248,231,0) 78%)}
+.hero .wrap{position:relative;z-index:1;padding-top:120px;padding-bottom:110px}
+.hero .kicker{color:var(--red);font-weight:700}
+.hero h1{font-size:clamp(40px,4.6vw,66px);font-weight:900;color:var(--navy);letter-spacing:.02em;margin:18px 0 26px;max-width:9.5em}
+.hero h1 span{display:inline-block;color:var(--red);font-weight:700;font-size:.56em;letter-spacing:.06em;margin-top:14px;padding-bottom:6px;border-bottom:4px solid var(--gold)}
+.hero p.lead{font-size:23px;max-width:21em;color:#334155}
+.hero .meta{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:40px;max-width:26em;font-size:20px;color:#475569}
+.hero .meta b{color:var(--red);font-weight:900;font-size:24px}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:44px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:21px;padding:16px 30px;border-radius:6px;transition:transform .15s,background .15s}
+.btn:hover{background:#B01A29;transform:translateY(-2px)}
+
+/* ---------- thesis band ---------- */
+.thesis{background:var(--paper);border-bottom:1px solid var(--line)}
+.thesis .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;padding-top:80px;padding-bottom:80px;align-items:center}
+.thesis blockquote{margin:0;font-family:var(--serif);font-size:clamp(30px,3.4vw,44px);font-weight:700;line-height:1.5;color:var(--navy)}
+.thesis blockquote em{font-style:normal;color:var(--red);background:linear-gradient(transparent 62%,var(--gold-soft) 62%)}
+.thesis cite{display:block;margin-top:20px;font-style:normal;font-family:var(--sans);font-size:20px;color:var(--ink-2)}
+.map{list-style:none;margin:0;padding:0;counter-reset:m}
+.map li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.map li:last-child{border-bottom:1px solid var(--line)}
+.map li a{text-decoration:none}
+.map .n{font-family:var(--serif);font-size:32px;font-weight:900;color:var(--gold);line-height:1.2}
+.map b{display:block;font-size:22px;color:var(--navy)}
+.map span{font-size:20px;color:var(--ink-2)}
+
+/* ---------- chapter ---------- */
+.chapter{padding:110px 0 40px}
+.chapter + .chapter{border-top:1px solid var(--line)}
+.ch-head{display:grid;grid-template-columns:auto 1fr;gap:12px 40px;align-items:end;margin-bottom:48px}
+.ch-num{font-family:var(--serif);font-weight:900;font-size:clamp(110px,14vw,190px);line-height:.8;color:transparent;-webkit-text-stroke:2px var(--gold);grid-row:span 2}
+.ch-label{font-size:20px;letter-spacing:.2em;color:var(--red);font-weight:700}
+.ch-head h2{font-size:clamp(36px,4.4vw,56px);font-weight:900;color:var(--navy)}
+.ch-head h2 small{display:block;font-size:max(20px,.5em);font-weight:500;color:var(--ink-2);margin-top:10px;letter-spacing:.04em}
+figure{margin:0}
+.fig{border-radius:10px;overflow:hidden;background:var(--navy);aspect-ratio:16/9;box-shadow:0 30px 60px -30px rgba(15,23,42,.45)}
+.fig img{width:100%;height:100%;object-fit:cover}
+figcaption{font-size:20px;color:var(--ink-2);margin-top:14px;padding-left:16px;position:relative}
+figcaption::before{content:"";position:absolute;left:0;top:.85em;width:8px;height:1px;background:var(--gold)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:56px}
+
+.lessons{display:grid;gap:0}
+.lesson{display:grid;grid-template-columns:230px 1fr;gap:40px;padding:48px 0;border-top:1px solid var(--line)}
+.lesson:first-child{border-top:2px solid var(--navy)}
+.lesson .tag{font-family:var(--serif);font-size:20px;color:var(--gold);font-weight:900;letter-spacing:.1em}
+.lesson h3{font-size:30px;color:var(--navy);font-weight:900;margin-top:6px}
+.lesson .body{max-width:var(--measure)}
+.lesson .body p:last-child{margin-bottom:0}
+.story{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:26px 30px;margin:24px 0}
+.story .lab{display:inline-block;font-size:20px;font-weight:700;color:#fff;background:var(--navy);padding:2px 14px;border-radius:999px;margin-bottom:10px}
+.story p{margin:0}
+.quote{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--red);line-height:1.55;margin:30px 0;padding:6px 0 6px 30px;background:linear-gradient(var(--gold),var(--gold)) left/4px 100% no-repeat}
+ul.dots{padding:0;margin:0 0 1em;list-style:none}
+ul.dots li{position:relative;padding-left:30px;margin:.45em 0}
+ul.dots li::before{content:"";position:absolute;left:4px;top:.72em;width:10px;height:10px;border:2px solid var(--red);border-radius:50%}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:24px 0;background:var(--paper)}
+.compare>div{padding:24px 26px}
+.compare>div+div{border-left:1px solid var(--line)}
+.compare h4{font-size:22px;margin-bottom:8px}
+.compare .bad h4{color:var(--ink-2)}
+.compare .good{background:#FFF9EC}
+.compare .good h4{color:var(--red)}
+.compare p{margin:0;font-size:20px}
+
+/* ---------- interactive: challenge ---------- */
+.dark{background:var(--navy);color:#E2E8F0;padding:100px 0;margin-top:80px}
+.dark h2{color:#fff;font-size:clamp(34px,4vw,50px);font-weight:900}
+.dark .ch-label{color:var(--gold)}
+.dark .intro{max-width:36em;color:#CBD5E1;margin-top:18px}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:44px}
+.flip{appearance:none;text-align:left;font:inherit;color:inherit;cursor:pointer;background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.3);border-radius:10px;padding:24px;min-height:190px;transition:background .15s,border-color .15s}
+.flip:hover{background:rgba(212,175,55,.08);border-color:var(--gold)}
+.flip b{display:block;font-family:var(--serif);font-size:24px;color:#fff}
+.flip .hint{display:block;font-size:20px;color:var(--gold);margin-top:10px}
+.flip .ans{display:none;font-size:20px;line-height:1.75;margin-top:12px;color:#E2E8F0}
+.flip[aria-expanded="true"]{background:rgba(207,32,49,.16);border-color:var(--red)}
+.flip[aria-expanded="true"] .ans{display:block}
+.flip[aria-expanded="true"] .hint{display:none}
+.verdict{margin-top:40px;font-family:var(--serif);font-size:30px;color:var(--gold);font-weight:700}
+
+/* ---------- interactive: calculator ---------- */
+.calc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:34px;margin:28px 0;box-shadow:0 20px 50px -35px rgba(15,23,42,.5)}
+.calc h4{font-size:26px;color:var(--navy);margin-bottom:6px}
+.calc .sub{font-size:20px;color:var(--ink-2);margin-bottom:22px}
+.calc .row{display:grid;grid-template-columns:1fr 150px;gap:18px;align-items:center;padding:12px 0;border-top:1px dashed var(--line)}
+.calc label{font-size:20px}
+.calc input{font:inherit;font-size:21px;width:100%;padding:8px 12px;border:1px solid #CBD5E1;border-radius:6px;text-align:right;font-variant-numeric:tabular-nums;color:var(--navy)}
+.calc .out{margin-top:22px;padding:22px 24px;border-radius:10px;background:var(--bg);font-size:21px}
+.calc .out .big{font-family:var(--serif);font-size:34px;font-weight:900;color:var(--navy);font-variant-numeric:tabular-nums}
+.calc .judge{display:inline-block;margin-top:10px;font-weight:700;padding:4px 16px;border-radius:999px;font-size:20px}
+.judge.ok{background:#E6F4EA;color:#14532D}
+.judge.warn{background:#FDECEE;color:#9F1239}
+
+/* ---------- diagrams ---------- */
+.diagram{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:30px;margin:28px 0}
+.diagram svg{width:100%;height:auto}
+.diagram svg text{font-family:var(--sans)}
+.legend{display:grid;gap:12px;margin-top:18px}
+.legend div{display:grid;grid-template-columns:36px 1fr;gap:12px;font-size:20px}
+.legend i{width:24px;height:24px;border-radius:50%;margin-top:6px}
+
+/* ---------- checklist ---------- */
+.check{list-style:none;padding:0;margin:20px 0}
+.check li{border-top:1px solid var(--line)}
+.check li:last-child{border-bottom:1px solid var(--line)}
+.check label{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:16px 4px;cursor:pointer}
+.check input{width:26px;height:26px;margin-top:6px;accent-color:var(--red)}
+.check input:checked + span{color:var(--ink-2);text-decoration:line-through;text-decoration-color:var(--gold)}
+.check .count{font-size:20px;color:var(--ink-2)}
+
+/* ---------- quiz ---------- */
+.quiz{background:#FFF9EC;padding:100px 0;margin-top:60px;border-top:1px solid #EFE3BF}
+.quiz h2{font-size:clamp(34px,4vw,50px);font-weight:900;color:var(--navy)}
+.q{background:var(--paper);border:1px solid #EFE3BF;border-radius:10px;margin-top:16px}
+.q summary{cursor:pointer;list-style:none;padding:22px 26px;font-weight:700;font-size:22px;color:var(--navy);display:grid;grid-template-columns:52px 1fr 30px;gap:8px;align-items:start}
+.q summary::-webkit-details-marker{display:none}
+.q summary .no{font-family:var(--serif);color:var(--gold);font-size:24px}
+.q summary::after{content:"＋";color:var(--red);font-size:24px;line-height:1.5}
+.q[open] summary::after{content:"－"}
+.q .a{padding:0 26px 24px 86px;color:var(--ink)}
+
+/* ---------- golden circle ---------- */
+.gc{display:grid;grid-template-columns:360px 1fr;gap:40px;align-items:center}
+
+/* ---------- footer ---------- */
+footer{background:var(--navy-2);color:#CBD5E1;padding:90px 0 70px;text-align:center}
+footer .final{font-family:var(--serif);font-size:clamp(32px,4vw,52px);color:#fff;font-weight:900;line-height:1.45}
+footer .final em{font-style:normal;color:var(--gold)}
+footer p{font-size:20px;margin-top:30px}
+
+@media (max-width:860px){
+  body{font-size:20px}
+  .thesis .wrap,.duo,.gc{grid-template-columns:1fr}
+  .lesson{grid-template-columns:1fr;gap:12px;padding:36px 0}
+  .ch-head{grid-template-columns:1fr}
+  .ch-num{grid-row:auto;font-size:96px}
+  .compare{grid-template-columns:1fr}
+  .compare>div+div{border-left:0;border-top:1px solid var(--line)}
+  .bar .brand{display:none}
+  .bar nav{margin-left:0;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent);padding-right:40px}
+  .calc .row{grid-template-columns:1fr}
+  .q .a{padding:0 22px 22px}
+  .quote{font-size:25px}
+  .hero .wrap{padding-top:36px;padding-bottom:64px}
+  .hero img{position:static;height:auto;aspect-ratio:16/10;object-position:78% center}
+  .hero::after{display:none}
+  .kicker{letter-spacing:.08em}
+  .hero .meta{gap:14px 24px}
+  .hero h1{text-shadow:0 1px 12px rgba(255,255,255,.8)}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">信任資產活教材</a>
+    <nav aria-label="章節導覽">
+      <a href="#ch1">01 信任貨幣</a>
+      <a href="#ch2">02 場景與氣場</a>
+      <a href="#ch3">03 引薦槓桿</a>
+      <a href="#ch4">04 系統實戰</a>
+      <a href="#ch5">05 世界級遊戲</a>
+      <a href="#quiz">課後自測</a>
+    </nav>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="title">
+  <img src="assets/hero-sunny.webp" alt="" width="1600" height="900">
+  <div class="wrap">
+    <div class="kicker">BNI ・ 大樹教練專題講座整理</div>
+    <h1 id="title">BNI 系統實戰與心態修練教材<span>打造不可摧毀的信任資產</span></h1>
+    <p class="lead">從商業本質、情緒智慧，到 76 國共用的世界級規則——拿掉「BNI」三個字的框架，你會看見它其實是一門關於「事業發展」的課。</p>
+    <div class="meta"><div><b>5</b> 章核心觀念</div><div><b>23</b> 個重點單元</div><div><b>3</b> 個互動練習</div><div>約 <b>25</b> 分鐘讀完</div></div>
+    <a class="btn" href="#thesis">開始閱讀 ↓</a>
+  </div>
+</section>
+
+<section class="thesis" id="thesis" aria-label="全書主旨">
+  <div class="wrap">
+    <div>
+      <blockquote>你在這個世界上所擁有的一切，<em>都是用信任換來的。</em></blockquote>
+      <cite>—— 整堂課只為一件事：來到 BNI，就是為了「贏得別人對你的信任」。其他的，都是註解。</cite>
+    </div>
+    <ol class="map">
+      <li><a href="#ch1"><span class="n">01</span></a><a href="#ch1"><b>認知底層與情緒智慧</b><span>商業世界的「信任貨幣」</span></a></li>
+      <li><a href="#ch2"><span class="n">02</span></a><a href="#ch2"><b>場景戰略與溝通心理學</b><span>「不要」最大的對等氣場</span></a></li>
+      <li><a href="#ch3"><span class="n">03</span></a><a href="#ch3"><b>引薦槓桿與資源智囊團</b><span>客戶、人才、伯樂三層深度</span></a></li>
+      <li><a href="#ch4"><span class="n">04</span></a><a href="#ch4"><b>系統實戰與國際標準</b><span>期望值管理與一對一</span></a></li>
+      <li><a href="#ch5"><span class="n">05</span></a><a href="#ch5"><b>世界級遊戲與信念鍛鍊</b><span>76 國規則與翻轉挫折</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= CH1 ================= -->
+<section class="chapter" id="ch1" aria-labelledby="h-ch1">
+  <div class="wrap">
+    <div class="ch-head">
+      <div class="ch-num" aria-hidden="true">01</div>
+      <div class="ch-label">CHAPTER ONE</div>
+      <h2 id="h-ch1">認知底層與情緒智慧<small>商業世界唯一的硬通貨，叫做「信任」</small></h2>
+    </div>
+    <div class="duo">
+      <figure><div class="fig"><img src="assets/ch1a.webp" alt="兩位企業家握手，手中守護著一枚被玻璃罩保護的金幣" width="1600" height="900" loading="lazy"></div><figcaption>信任就是貨幣：被守護、可流通、能累積。</figcaption></figure>
+      <figure><div class="fig"><img src="assets/ch1b.webp" alt="穿西裝的企業主在健身房舉起金色啞鈴，背景是上升的長條圖" width="1600" height="900" loading="lazy"></div><figcaption>企業健身房：定時定點，鍛鍊事業體質。</figcaption></figure>
+    </div>
+
+    <div class="lessons">
+      <article class="lesson">
+        <div><div class="tag">LESSON 1.1</div><h3>信任，就是錢</h3></div>
+        <div class="body">
+          <p>古人說的「信」，本來就是錢的意思——所以才有<strong>「一諾千金」</strong>：我說了就算，不用打字條、不用簽合約。韓信落魄時受洗衣大娘一飯之恩，日後真的以千金相報，這就是「一飯千金」。</p>
+          <p>回到今天：顧客不信你，不會買；夥伴不信你，不會轉介紹；員工不信你，不會跟著你拚；廠商不信你，不會陪你度過難關；連你的另一半，不信你也不會嫁給你。</p>
+          <div class="quote">你所擁有的一切，終究都是用信任換來的。</div>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 1.2</div><h3>不被信任，<br>就是最大的懲罰</h3></div>
+        <div class="body">
+          <p>很多人覺得 BNI 規定很多：缺席幾次要離開、要準時、要穿著得體……但講者的看法剛好相反——<strong>根本沒有人要管你</strong>。你都當老闆了，就是不喜歡被管。</p>
+          <p>經常遲到、說話不算話、經常缺席的人，不需要任何罰則：大家對他投下「不信任票」，就是全世界最大的懲罰。</p>
+          <div class="story"><span class="lab">講者自嘲</span><p>「我最近一張罰單是超速 40 公里——凌晨、一路綠燈、沒車，就被拍了。對一個不超速的人來說，這條規定根本不存在。」</p></div>
+          <div class="quote">規定，永遠是在規定做不到的人。</div>
+          <p>BNI 的每一個機制——出席紀錄、準時、每週簡報——只是把你原本就有的紀律與自我要求<strong>「量化、亮化、被看見」</strong>。因為知道你有多自律的，只有被你服務過的人；而這世界上沒被你服務過的人，遠遠更多。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 1.3</div><h3>BNI 是企業健身房，<br>也是企業的大學</h3></div>
+        <div class="body">
+          <p>家裡買了健身器材，不代表你會練；健身房的價值在於<strong>環境</strong>：你會看到一個看起來沒你壯的人，舉的啞鈴比你重——「他能做三下，我應該能做五下。」你會看到事業已經上市的人還每週來，也會看到正在負債、仍有勇氣拚搏的人。</p>
+          <p>它也是一所大學：有條件就進來讀，學士、碩士、博士一路念；創業失敗回去上班，等條件到了再回來。它從不限制你只能來一次——所以對曾經的夥伴，也要多一層包容。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 1.4</div><h3>情緒失控，<br>來自「認知中的不合理」</h3></div>
+        <div class="body">
+          <p>情緒管理很重要，但不代表你沒有情緒——是人就有七情六慾。真正的問題是：<strong>情緒從哪裡來？</strong></p>
+          <div class="compare">
+            <div class="bad"><h4>陌生人罵你一句「神經病」</h4><p>你多半沒感覺——他又不認識我，隨便說說。</p></div>
+            <div class="good"><h4>穿同一條褲子長大的好兄弟這樣說</h4><p>你立刻失控——因為在你的認知裡，他「不應該」這樣。</p></div>
+          </div>
+          <p>讓你崩潰的從來不是事件本身，而是「我認為這不合理」。當你對人性的高度提升到<strong>「凡發生必合理」</strong>——幹部被挖角、客戶去買對手的產品、合作夥伴被搶走，都「很正常」——你就進入了古人說的<strong>「莊敬自強，處變不驚」</strong>。講者把這四個字濃縮成：<strong>理解萬歲</strong>。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 1.5</div><h3>說真話的「省力法則」</h3></div>
+        <div class="body">
+          <div class="quote">如果你說的是實話、是真話，你就不用記著你說過什麼話。</div>
+          <p>活得累的人，要記得跟 A 說的是 A 版本、跟 B 說的是 B 版本。在一個每週見面、長期閉環的環境裡，版本遲早會對不上。</p>
+          <div class="story"><span class="lab">現場故事</span><p>在中國大陸的景點，一把模型槍開價人民幣 70 元。學生拉著講者往前走，老闆一路喊價：60、50、40……最後 30 元成交，而且老闆還有賺。不是他們不講誠信，而是他們抓住了人性：<strong>你這輩子可能只會來一次</strong>，不需要售後、不需要一致。但我們選擇了每週都要再見面的環境——所以，只要一個版本。</p></div>
+          <p>延伸到公眾表達：<strong>把聽眾當聰明人，你就是台上最聰明的人</strong>；把聽眾當傻瓜，你就是最大的傻瓜。不懂就說「這題超出我的能力範圍，我回去研究」——真誠，就沒有人挑你毛病。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <!-- interactive challenge -->
+  <div class="dark" id="challenge">
+    <div class="wrap">
+      <div class="ch-label">互動挑戰 ・ 挑戰大樹教練</div>
+      <h2>找出 BNI 裡「跟信任無關」的一件事</h2>
+      <p class="intro">講者在課堂上公開下戰帖：只要你能說出 BNI 有任何一個流程、表單或規範跟建立信任無關，就算挑戰成功。點開每張卡片，看看它和信任的關係。</p>
+      <div class="grid-cards" id="cards">
+        <button class="flip" aria-expanded="false"><b>準時出席</b><span class="hint">點我看答案</span><span class="ans">出席紀錄把你的紀律量化。每週都在，大家需要時第一個想到你。</span></button>
+        <button class="flip" aria-expanded="false"><b>擔任領導幹部</b><span class="hint">點我看答案</span><span class="ans">半年持續曝光、每週拿麥克風；言行合一地把事做好，就是信任的展示櫃。</span></button>
+        <button class="flip" aria-expanded="false"><b>每週簡報</b><span class="hint">點我看答案</span><span class="ans">教育夥伴「我解決誰的問題」，讓他們知道該幫你找什麼樣的客戶。</span></button>
+        <button class="flip" aria-expanded="false"><b>一對一</b><span class="hint">點我看答案</span><span class="ans">BNI 的快車道：用對方法，一次一對一，信任感可能超過認識三年半的人。</span></button>
+        <button class="flip" aria-expanded="false"><b>服裝得體</b><span class="hint">點我看答案</span><span class="ans">對喜歡穿西裝的人根本不是規定；你怎麼對待場合，大家就怎麼判斷你。</span></button>
+        <button class="flip" aria-expanded="false"><b>邀請來賓</b><span class="hint">點我看答案</span><span class="ans">你帶來的人代表你的眼光；用「不要最大」的心態邀約，守住整塊招牌的信任。</span></button>
+        <button class="flip" aria-expanded="false"><b>見證分享</b><span class="hint">點我看答案</span><span class="ans">所有會賺錢的人都很會用見證：別人替你說的話，比你自己說的更可信。</span></button>
+        <button class="flip" aria-expanded="false"><b>缺席三次離開</b><span class="hint">點我看答案</span><span class="ans">這不是懲罰，而是保護大家的承諾：缺席的人本來就已經在流失信任了。</span></button>
+      </div>
+      <p class="verdict" id="verdict" aria-live="polite">挑戰尚未成功——目前每一項都和信任有關。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CH2 ================= -->
+<section class="chapter" id="ch2" aria-labelledby="h-ch2">
+  <div class="wrap">
+    <div class="ch-head">
+      <div class="ch-num" aria-hidden="true">02</div>
+      <div class="ch-label">CHAPTER TWO</div>
+      <h2 id="h-ch2">場景戰略與溝通心理學<small>選對場景，再談「不要最大」的對等氣場</small></h2>
+    </div>
+    <figure style="margin-bottom:56px"><div class="fig"><img src="assets/ch2.jpg" alt="燈火通明的宴會廳，一位講者從容地站在一旁發言" width="1600" height="900" loading="lazy"></div><figcaption>同一群人、不同的場景，對「贏」的定義就完全不同。</figcaption></figure>
+
+    <div class="lessons">
+      <article class="lesson">
+        <div><div class="tag">LESSON 2.1</div><h3>打破場景錯位</h3></div>
+        <div class="body">
+          <div class="compare">
+            <div class="bad"><h4>大胃王比賽</h4><p>贏＝吃最多。你在這裡談減肥，只會被嫌棄。</p></div>
+            <div class="good"><h4>公益社團</h4><p>贏＝捐最多。你在這裡說「我要賺最多」，就會被討厭。</p></div>
+          </div>
+          <p>社團不是不好，而是<strong>場景不對</strong>——它的主要功能是聯誼、公益或社交。打高爾夫之所以受老闆歡迎，是因為它創造了三、四個小時一起聊天的環境。BNI 則是專門為「生意增長、建立信任」設計的場景：場景選對，事半功倍。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 2.2</div><h3>「成功」只是一個代名詞</h3></div>
+        <div class="body">
+          <p>在沙漠裡又渴又餓三天三夜，有人遞給你花生糖——那不是你要的；一瓶水才是成功。平常考 20 分的人，60 分叫成功；平常考 98 分的人，100 分才算。100 元理髮店的成功是十分鐘搞定，3000 元的設計師則願意在鏡子前花好幾個小時。</p>
+          <p>但社會用「五子登科」——車子、房子、事業、妻子、孩子、存款——把成功框住了，於是「成功」這兩個字反而讓人麻痺。</p>
+          <div class="story"><span class="lab">行銷應用</span><p>沒人想報名「如何擁有成功」，但「做一個高 EQ 的領導者」「用包容帶好團隊」「如何讓另一半永遠愛你」都有人搶著上——其實講的都是成功者該具備的特質。<strong>換湯不換藥，但要換成對方心中那個具體的名詞。</strong>你的產品介紹也一樣。</p></div>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 2.3</div><h3>人只會喜歡兩種人</h3></div>
+        <div class="body">
+          <ul class="dots">
+            <li><b>跟自己很像的人</b>——看團體照，你第一個找的一定是自己。</li>
+            <li><b>自己欣賞、卻變不成的人</b>——話多的人，會欣賞安靜有氣質的人。</li>
+          </ul>
+          <p>兩個人在一起十年、二十年後分開，常常不是對方變了，而是你<strong>不再欣賞</strong>了。這條原則同樣適用在客戶與夥伴關係：讓人「像你」或「欣賞你」，關係才會長久。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 2.4</div><h3>行銷的真諦</h3></div>
+        <div class="body">
+          <div class="quote">顧客不需要你的時候知道你，需要你的時候立即想到你。</div>
+          <p>顧客會買，是因為他想買的那一刻，<strong>誰在他身邊</strong>。社群媒體你未必每天看，但 BNI 的夥伴你每週都會見到——這就是最有效率、最規律的品牌曝光。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 2.5</div><h3>談判與邀約哲學：<br>「不要」最大</h3></div>
+        <div class="body">
+          <p>談判誰會贏？不在乎的那一方。感情誰會贏？也是不在乎的那一方。你越渴望成交，就越容易輸。</p>
+          <div class="compare">
+            <div class="bad"><h4>求人式邀約</h4><p>「拜託啦，我這個月很缺業績，再來一次好不好？」——把整塊招牌搞得像宗教組織。</p></div>
+            <div class="good"><h4>「不要最大」式邀約</h4><p>「我沒有要你加入，只是讓你來看看。你看了喜歡，我們再進一步聊。」</p></div>
+          </div>
+          <p>這也是 <strong>One Team</strong> 的真義：我們都在同一個「行業」裡。保險、直銷、房地產、ESG 都一樣——只要有人亂做，認真做的人就會跟著辛苦。用正確的方式介紹 BNI，這塊招牌才會越擦越亮。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CH3 ================= -->
+<section class="chapter" id="ch3" aria-labelledby="h-ch3">
+  <div class="wrap">
+    <div class="ch-head">
+      <div class="ch-num" aria-hidden="true">03</div>
+      <div class="ch-label">CHAPTER THREE</div>
+      <h2 id="h-ch3">引薦槓桿與資源智囊團<small>創業老闆的三大難題：客戶、人才、伯樂</small></h2>
+    </div>
+    <figure style="margin-bottom:56px"><div class="fig"><img src="assets/ch3.jpg" alt="深色大理石地面上三圈向外擴張的金色光環，人物站在不同圈層" width="1600" height="900" loading="lazy"></div><figcaption>引薦的三層深度：一圈比一圈遠，也一圈比一圈需要信任。</figcaption></figure>
+
+    <div class="diagram" aria-label="引薦三層同心圓示意圖">
+      <svg viewBox="0 0 900 380" role="img" aria-labelledby="ringT">
+        <title id="ringT">引薦三層：潛在顧客、轉介紹通路、伯樂與貴人</title>
+        <circle cx="200" cy="190" r="175" fill="#FBF5E1" stroke="#D4AF37" stroke-width="3"/>
+        <circle cx="200" cy="190" r="118" fill="#F3E7BE" stroke="#D4AF37" stroke-width="2"/>
+        <circle cx="200" cy="190" r="60" fill="#CF2031"/>
+        <text x="200" y="198" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">客戶</text>
+        <text x="200" y="110" text-anchor="middle" fill="#1E293B" font-size="20" font-weight="700">人才</text>
+        <text x="200" y="45" text-anchor="middle" fill="#1E293B" font-size="20" font-weight="700">伯樂</text>
+        <g font-size="20" fill="#1E293B">
+          <rect x="430" y="40" width="22" height="22" rx="11" fill="#CF2031"/>
+          <text x="468" y="58" font-weight="700">第一層｜潛在顧客</text>
+          <text x="468" y="88" fill="#475569">分會有多少人，就有多少位扎扎實實的潛在顧客</text>
+          <rect x="430" y="148" width="22" height="22" rx="11" fill="#F3E7BE" stroke="#D4AF37"/>
+          <text x="468" y="166" font-weight="700">第二層｜轉介紹與人才庫</text>
+          <text x="468" y="196" fill="#475569">夥伴打開朋友圈，也成為不領薪水的專家團隊</text>
+          <rect x="430" y="256" width="22" height="22" rx="11" fill="#FBF5E1" stroke="#D4AF37"/>
+          <text x="468" y="274" font-weight="700">第三層｜伯樂與貴人</text>
+          <text x="468" y="304" fill="#475569">長期觀察你的人，願意交出最關鍵的人脈與資源</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="lessons">
+      <article class="lesson">
+        <div><div class="tag">LESSON 3.1</div><h3>第一層：<br>客戶在哪裡？</h3></div>
+        <div class="body">
+          <p>名片、社團、網站、粉專、IG——創業者做的一切，都在回答「客戶在哪裡」。BNI 只是<strong>直接了當</strong>地在增加客戶數。</p>
+          <p>你的緣故名單再多，LINE 和 Facebook 也就 5000 人上限，真正常聯絡的不超過 300；而且最會拒絕你、吐槽你的，往往就是這份名單裡的人。真正的大市場在名單之外。</p>
+          <div class="story"><span class="lab">現場故事</span><p>「我現在不會是你的顧客——20 年內我都不打算買廠房。但如果我們相處五年、十年，哪天我真的需要，你覺得我會找誰？」單身的人不是嬰兒用品的顧客、騎機車的人還不是汽車的顧客——<strong>只是還沒到那一天</strong>。</p></div>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 3.2</div><h3>第二層：<br>介紹客戶才是真信任</h3></div>
+        <div class="body">
+          <p>如果我吃素、你賣牛排，我這輩子都不會是你的顧客。但我周圍一堆愛吃牛排的人，而我太欣賞你了——這才是你真正要的效果。</p>
+          <div class="compare">
+            <div class="bad"><h4>是顧客，但不介紹</h4><p>只是捧場：「我買了，不要再來吵我了。」</p></div>
+            <div class="good"><h4>不是顧客，卻一直介紹</h4><p>這才代表他對你真正的信任。</p></div>
+          </div>
+          <p>講者在台南籌辦的分會裡有洗車業者：50 位會員、每人至少一台車，忙到最後連出席時間都沒有。也有甜點會員回鍋後，講座茶點、新生兒彌月禮、教學活動全都找上她——客戶「莫名其妙」就增加了。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 3.3</div><h3>人才庫：<br>「小叮噹」專家團隊</h3></div>
+        <div class="body">
+          <p>公司越大，越需要會計、法務、採購、行政、AI 人才——每一個都是薪水與勞資壓力。但一個分會有多少會員，就有多少種人才：<strong>跟你不是勞資關係，卻能全力支持你</strong>。</p>
+          <p>同樣賣保健品，你只能靠個人能力服務客戶；有分會的人，卻能變成客戶的一站式服務中心——要律師、要水電、要修車都有人。客戶會說：「你是小叮噹嗎？我要什麼人你都有！」</p>
+          <div class="quote">「你想見誰？星期四早上，我帶你去見他。」</div>
+          <p>外面很多人說「我認識誰」，一約就破功；在 BNI，你不但說得出，還保證他會出現——這就是你在客戶心中的分量。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 3.4</div><h3>第三層：伯樂</h3></div>
+        <div class="body">
+          <p>伯樂是發自內心欣賞你、有條件支持你、願意交出最重要資源的人。但伯樂<strong>需要相處、觀察、一對一</strong>——到了某個程度，才會把背後的關鍵人脈給你。</p>
+          <div class="story"><span class="lab">講者親身經歷</span><p>講者自掏腰包租飯店場地，每週會後幫夥伴開課，整整一年——在地最大客家餐廳老闆、醫美診所老闆娘、知名律師都來聽。一年後，分會的室內設計師說：「教練，跟我去馬來西亞講課。」對方集團接班人召集五、六十位主管聽了兩小時——後來講者在那裡講了五年。</p></div>
+          <div class="story"><span class="lab">誰也想不到的連結</span><p>發明輕便雨衣的老先生，想被引薦進中鋼福委會。最後幫上忙的，竟是做大腸水療的會員——她以前是護理師，中鋼福委會的負責人曾是她的病人。<strong>你永遠不知道你認識的人認識誰。</strong></p></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CH4 ================= -->
+<section class="chapter" id="ch4" aria-labelledby="h-ch4">
+  <div class="wrap">
+    <div class="ch-head">
+      <div class="ch-num" aria-hidden="true">04</div>
+      <div class="ch-label">CHAPTER FOUR</div>
+      <h2 id="h-ch4">系統實戰與國際標準<small>期望值管理、信任曲線與一對一的正確打開方式</small></h2>
+    </div>
+    <figure style="margin-bottom:56px"><div class="fig"><img src="assets/ch4.webp" alt="棒球打者揮棒擊中金色的球，旁邊兩位企業家在玻璃桌前檢視資料" width="1600" height="900" loading="lazy"></div><figcaption>BNI 給你的是好球，不是保證安打。</figcaption></figure>
+
+    <div class="lessons">
+      <article class="lesson">
+        <div><div class="tag">LESSON 4.1</div><h3>期望值管理</h3></div>
+        <div class="body">
+          <p>厲害的導遊不會把景點吹成「此生必看」，只說「還不錯，大家都會去拍照」——你到了反而驚呼「怎麼這麼漂亮」。期望太高，不管是顧客、員工還是老闆，都會「不如預期」。</p>
+          <p>用在 BNI，可以把投入與期待放在同一個天平上算一算：</p>
+
+          <div class="calc" id="calc">
+            <h4>投入與期待試算器</h4>
+            <p class="sub">預設數字取自課堂示範：每天工作 6 小時、每月 20 天，年績效 6000 萬；在 BNI 每週投入 20 小時。</p>
+            <div class="row"><label for="c-hours">本業：每天工作幾小時</label><input id="c-hours" type="number" min="1" value="6"></div>
+            <div class="row"><label for="c-days">本業：每月工作幾天</label><input id="c-days" type="number" min="1" value="20"></div>
+            <div class="row"><label for="c-rev">本業：年績效（萬元）</label><input id="c-rev" type="number" min="1" value="6000"></div>
+            <div class="row"><label for="c-bni">BNI：每週投入幾小時（會議、一對一、引薦）</label><input id="c-bni" type="number" min="0" value="20"></div>
+            <div class="row"><label for="c-goal">期望透過 BNI 一年增加（萬元）</label><input id="c-goal" type="number" min="0" value="2400"></div>
+            <div class="out" aria-live="polite" id="c-out"></div>
+          </div>
+          <p>講者的結論很溫和：期待高不是錯，<strong>那就把 BNI 的投入從 3 小時加到 6 小時、10 小時、20 小時</strong>——你就會知道績效是怎麼換來的。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 4.2</div><h3>引薦是「好球」，<br>不是保證安打</h3></div>
+        <div class="body">
+          <p>如果來到 BNI 每一筆引薦都保證成交，入會費應該是 3980 萬。遊戲規則是：<strong>我投球、你揮棒</strong>；好球不揮是你的事，揮棒落空也是你的事，三好球就出局。</p>
+          <p>但投球的人不是對手——他會盡可能把球投到你打得到的位置，因為他希望你打擊成功。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 4.3</div><h3>信任需要時間，<br>訓練需要環境</h3></div>
+        <div class="body">
+          <ul class="dots">
+            <li><b>18 個月信任曲線</b>：大約一年半，才能大概率贏得多數人的信任；把每件事都做對的人，可能三個月就做到。</li>
+            <li><b>交朋友要花多少時間？</b>課堂引用的研究：從陌生到普通朋友約需 50 小時，成為真正的好朋友則要約 200 小時。</li>
+            <li><b>會議內、會議外</b>，都是建立信任的時刻。有些廠商你認識 18 年都不見得信你——BNI 的價值在於<strong>「快速」</strong>。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 4.4</div><h3>一對一的國際標準流程</h3></div>
+        <div class="body">
+          <p>為什麼表格要<strong>提前一週交換</strong>？想像你要拿下中鋼福委會這種大客戶，你會花兩三週研究它的文化、歷史、喜好與需求才去提案；去面試也一樣，坐下來才說「我 Google 一下貴公司」，誰會錄取你？</p>
+          <div class="quote">坐下來才翻表單，在高階企業家眼中，就是你不懂這套系統——跟你合作有風險。</div>
+          <p>勾一勾，你下一次一對一做到了幾項：</p>
+          <ul class="check" id="check">
+            <li><label><input type="checkbox"><span>約好時間、地點</span></label></li>
+            <li><label><input type="checkbox"><span>提前一週交換一對一表格</span></label></li>
+            <li><label><input type="checkbox"><span>上網研究對方的公司、產品與客群</span></label></li>
+            <li><label><input type="checkbox"><span>準備好要聊的問題與自己的資料文件</span></label></li>
+            <li><label><input type="checkbox"><span>現場專注傾聽與發問，圍繞「建立信任關係」（VCP：知名度 → 可信度 → 獲利度）</span></label></li>
+            <li><label><input type="checkbox"><span>約一小時、有計畫地結束，並約定下一步</span></label></li>
+          </ul>
+          <p class="count" id="check-count" aria-live="polite">已完成 0 / 6</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 4.5</div><h3>一對一前的四個自問</h3></div>
+        <div class="body">
+          <ul class="dots">
+            <li>我花了多少時間跟夥伴相處？連普通朋友的時數都沒有，他敢給我引薦嗎？</li>
+            <li>我是否經常跟夥伴分享：我為客戶提供了什麼價值、他們為什麼找我而不找別人？<strong>見面是在教育夥伴，不是在推銷。</strong></li>
+            <li>我是否常用見證？所有會賺錢的人都很會用見證。</li>
+            <li>我是否願意花時間了解夥伴的生意模式？不了解，就沒有心介紹給別人。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 4.6</div><h3>專注做最關鍵的 20%</h3></div>
+        <div class="body">
+          <p>分會的律師一開始「包山包海」，人越多越累，後來定位成<strong>企業法律顧問</strong>，只服務成立五年以上的公司，估計有三十多家會員請他當顧問，還請退休法官加入團隊。</p>
+          <p>早餐店從賣豆漿油條，到加鐵板麵、紅茶、漢堡，最後變成「早餐店」；但也有只賣蛋餅、大排長龍的店。美國有分會同時有 17 位律師——刑事、專利、勞方、資方、藝人、土地、軍事法庭……分得越細，越不競爭。</p>
+          <p>你的不擅長，剛好是別人的擅長；這就是協力團隊。也記得：<strong>太忙應該找人手，而不是離開。</strong></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CH5 ================= -->
+<section class="chapter" id="ch5" aria-labelledby="h-ch5">
+  <div class="wrap">
+    <div class="ch-head">
+      <div class="ch-num" aria-hidden="true">05</div>
+      <div class="ch-label">CHAPTER FIVE</div>
+      <h2 id="h-ch5">世界級遊戲與信念鍛鍊<small>規則全球一樣，勝負看默契與信任</small></h2>
+    </div>
+    <figure style="margin-bottom:56px"><div class="fig"><img src="assets/ch5.webp" alt="來自不同國家的企業領袖圍繞著發光的金色地球全息影像" width="1600" height="900" loading="lazy"></div><figcaption>全球 76 國，同一套公開規則。</figcaption></figure>
+
+    <div class="lessons">
+      <article class="lesson">
+        <div><div class="tag">LESSON 5.1</div><h3>我們在打一場<br>世界級的遊戲</h3></div>
+        <div class="body">
+          <p>台灣棒球隊和肯亞棒球隊從沒見過面，但一上場，雙方都懂規則。BNI 也是：你跟肯亞的會員第一次見面，你們玩的是同一套規則——全世界 76 個國家都一樣。</p>
+          <div class="quote">規則一樣，勝負看隊員之間的默契、紀律與信任深度。</div>
+          <p>國際教材就放在眼前：照著說明書做，效果自然出來；不照做，再怪效果不好也沒有用。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 5.2</div><h3>凡事發生必有其目的，<br>並有助於我</h3></div>
+        <div class="body">
+          <p>這是講者 1997 年上課學到、用了快 30 年的信念。任何事情發生，只問兩個問題：</p>
+          <ul class="dots">
+            <li>這件事對我有什麼好處？</li>
+            <li>我從這件事學到了什麼？</li>
+          </ul>
+          <div class="story"><span class="lab">上週才發生</span><p>講者開車到台北講課，到了才發現行李根本沒上車，只穿著運動服。講了 6000 多場從沒發生過——「太好了，終於要穿運動服講一堂課，證明我課講得好跟穿不穿西裝無關。」學到什麼？出門還是要逐項清單檢查。</p></div>
+          <p>好用的觀念就拿來用，遇到更好的就更新、堆疊上去——一致性的答案，是一層一層疊出來的。</p>
+        </div>
+      </article>
+
+      <article class="lesson">
+        <div><div class="tag">LESSON 5.3</div><h3>黃金圈：<br>信任從哪裡來</h3></div>
+        <div class="body">
+          <div class="gc">
+            <svg viewBox="0 0 360 360" role="img" aria-labelledby="gcT">
+              <title id="gcT">黃金圈：外圈引薦與事業，中圈信任，核心自我要求與承諾</title>
+              <circle cx="180" cy="180" r="172" fill="#FBF5E1" stroke="#D4AF37" stroke-width="3"/>
+              <circle cx="180" cy="180" r="112" fill="#1E293B"/>
+              <circle cx="180" cy="180" r="56" fill="#CF2031"/>
+              <text x="180" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#1E293B">發展事業・引薦</text>
+              <text x="180" y="110" text-anchor="middle" font-size="22" font-weight="700" fill="#D4AF37">信任</text>
+              <text x="180" y="176" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">承諾</text>
+              <text x="180" y="202" text-anchor="middle" font-size="20" fill="#fff">自我要求</text>
+            </svg>
+            <div>
+              <p>表面上，我們是為了發展事業、得到引薦。</p>
+              <p>中間一層：別人為什麼願意給你引薦？因為你贏得了他的<strong>信任</strong>。</p>
+              <p>最核心：他為什麼信任你？因為你是一個<strong>自我要求高、說到做到</strong>的人——信任源自承諾，來自能力與品格。</p>
+              <p>BNI 的七大核心價值，就是衡量一個人能否被信任的特質；你完全可以照抄回自己的公司。</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= QUIZ ================= -->
+<section class="quiz" id="quiz" aria-labelledby="h-quiz">
+  <div class="wrap">
+    <div class="ch-label">課後自測</div>
+    <h2 id="h-quiz">七題，檢查你真的懂了嗎</h2>
+    <details class="q"><summary><span class="no">Q1</span><span>為什麼講者說 BNI「根本沒有人要管你」？</span></summary><div class="a">因為不被信任就是最大的懲罰。所有機制只是把你的紀律量化、亮化、被看見；規定永遠只在規定做不到的人。</div></details>
+    <details class="q"><summary><span class="no">Q2</span><span>情緒失控的核心原因是什麼？</span></summary><div class="a">發生了在你認知中「不合理」的事。把高度提升到「凡發生必合理」，就能處變不驚——理解萬歲。</div></details>
+    <details class="q"><summary><span class="no">Q3</span><span>為什麼在 BNI 只能有「一個版本」？</span></summary><div class="a">這是每週見面的長期閉環環境，版本遲早會被對照。說實話與真話，就不用記住自己說過什麼。</div></details>
+    <details class="q"><summary><span class="no">Q4</span><span>邀約來賓時，「不要最大」該怎麼說？</span></summary><div class="a">「我沒有要你加入，只是讓你來看看；你喜歡，我們再進一步聊。」不在乎結果的一方，氣場最強。</div></details>
+    <details class="q"><summary><span class="no">Q5</span><span>引薦的三層深度分別是什麼？</span></summary><div class="a">第一層潛在顧客；第二層轉介紹通路與不領薪水的人才庫；第三層是長期觀察你、願意交出關鍵資源的伯樂。</div></details>
+    <details class="q"><summary><span class="no">Q6</span><span>一對一表格為什麼要提前一週交換？</span></summary><div class="a">讓你有足夠時間研究對方的公司與需求，坐下來直接聊重點——就像準備一場大客戶提案或重要面試。</div></details>
+    <details class="q"><summary><span class="no">Q7</span><span>遇到意外挫折時，要問自己哪兩個問題？</span></summary><div class="a">「這件事對我有什麼好處？」以及「我從這件事學到了什麼？」</div></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="final">來到 BNI，只為了一件事：<br><em>贏得別人對你的信任。</em></p>
+    <p>本教材依講座錄音整理改寫，故事與數字皆為講者現場分享。</p>
+  </div>
+</footer>
+
+<script>
+// progress + active nav
+const bar=document.getElementById('progress');
+const links=[...document.querySelectorAll('.bar nav a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+function onScroll(){
+  const h=document.documentElement;const p=h.scrollTop/(h.scrollHeight-h.clientHeight);
+  bar.style.width=(p*100)+'%';
+  let idx=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<140)idx=i});
+  links.forEach((a,i)=>a.classList.toggle('on',i===idx));
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// challenge cards
+const cards=[...document.querySelectorAll('.flip')];const verdict=document.getElementById('verdict');
+cards.forEach(c=>c.addEventListener('click',()=>{
+  c.setAttribute('aria-expanded',c.getAttribute('aria-expanded')==='true'?'false':'true');
+  const n=cards.filter(x=>x.getAttribute('aria-expanded')==='true').length;
+  verdict.textContent=n===cards.length?'全部翻開了——沒有任何一項跟信任無關。挑戰失敗，觀念成功！':`已翻開 ${n} / ${cards.length}：目前每一項都和信任有關。`;
+}));
+
+// calculator
+const $=id=>document.getElementById(id);
+function calc(){
+  const h=+$('c-hours').value||0,d=+$('c-days').value||0,rev=+$('c-rev').value||0,b=+$('c-bni').value||0,g=+$('c-goal').value||0;
+  const baseHrs=h*d*12, bniHrs=b*4*12;
+  const rate=baseHrs?rev/baseHrs:0;            // 萬元 / 小時
+  const fair=Math.round(rate*bniHrs);
+  const need=rate?Math.ceil(g/rate/48):0;       // 每週需投入
+  const ok=g<=fair;
+  $('c-out').innerHTML=`你的本業每小時約創造 <b>${rate.toFixed(2)}</b> 萬元。<br>以同樣效率，BNI 每週 ${b} 小時，一年合理可期待約<br><span class="big">${fair.toLocaleString()} 萬元</span><br>`+
+   (ok?`<span class="judge ok">你的期待 ${g.toLocaleString()} 萬元：合理</span>`
+      :`<span class="judge warn">你的期待 ${g.toLocaleString()} 萬元：偏高——每週約需投入 ${need} 小時</span>`);
+}
+document.querySelectorAll('#calc input').forEach(i=>i.addEventListener('input',calc));calc();
+
+// checklist (persist)
+const KEY='bni-1on1-check';const boxes=[...document.querySelectorAll('#check input')];
+let saved=[];try{saved=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+boxes.forEach((b,i)=>{b.checked=!!saved[i];b.addEventListener('change',upd)});
+function upd(){const s=boxes.map(b=>b.checked);try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}
+  const n=s.filter(Boolean).length;document.getElementById('check-count').textContent=`已完成 ${n} / ${boxes.length}`+(n===boxes.length?'——這就是國際標準的一對一！':'');}
+upd();
+</script>
+</body>
+</html>
